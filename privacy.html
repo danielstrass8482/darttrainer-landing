@@ -42,12 +42,7 @@
   <p>Wenn du die Coach-Analyse oder Video-Analyse nutzt, werden deine Statistikdaten temporär an die Anthropic Claude API übermittelt. Diese Daten werden nicht für das Training von KI-Modellen verwendet und nicht dauerhaft gespeichert.</p>
 
   <h2>6. Sprachausgabe</h2>
-  <p>Für die Sprachansagen wird die ElevenLabs API verwendet. Der anzusagende Text wird temporär übermittelt und nicht gespeichert. Ausnahme: Audioclips für Spielernamen werden zentral gespeichert, siehe Abschnitt 6a.</p>
-
-  <h2>6a. Namensansagen</h2>
-  <p>Damit die App auch Spielernamen ansagen kann, die nicht in der mitgelieferten Namensliste enthalten sind, wird für einen solchen Namen einmalig ein kurzer Audioclip erzeugt. Dazu wird nur der eingegebene Spielername an die ElevenLabs API übermittelt. Der erzeugte Clip wird zentral in Firebase Storage (siehe Abschnitt 4) gespeichert, damit er für alle Spieler mit demselben Namen wiederverwendet werden kann.</p>
-  <p>Gespeichert wird ausschließlich die Audiodatei, abgelegt unter dem vereinheitlichten Namen (Kleinschreibung, Umlaute umgeschrieben). Sie ist nicht mit deinem Account, deiner Nutzerkennung oder deinem Gerät verknüpft. Zum Schutz vor Missbrauch wird je Account lediglich ein täglicher Zähler der Neuerzeugungen geführt; dieser enthält keine Namen.</p>
-  <p>Auf Anfrage an hello@darttrainer.app löschen wir den Clip zu einem Namen.</p>
+  <p>Für die Sprachansagen wird die ElevenLabs API verwendet. Der anzusagende Text wird temporär übermittelt und nicht gespeichert.</p>
 
   <h2>7. Deine Rechte</h2>
   <p>Du hast das Recht auf Auskunft, Berichtigung und Löschung deiner Daten. Zur Löschung deines Accounts wende dich an: hello@darttrainer.app</p>

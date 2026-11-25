@@ -42,12 +42,7 @@
   <p>When you use the coach analysis or video analysis, your statistics data is temporarily transmitted to the Anthropic Claude API. This data is not used for training AI models and is not permanently stored.</p>
 
   <h2>6. Voice Output</h2>
-  <p>The ElevenLabs API is used for voice announcements. The text to be announced is transmitted temporarily and not stored. Exception: audio clips for player names are stored centrally, see section 6a.</p>
-
-  <h2>6a. Name Announcements</h2>
-  <p>So that the app can also announce player names that are not part of the built-in name list, a short audio clip is generated once for such a name. Only the entered player name is sent to the ElevenLabs API for this. The generated clip is stored centrally in Firebase Storage (see section 4) so that it can be reused for every player with the same name.</p>
-  <p>Only the audio file is stored, filed under the normalised name (lower case, German umlauts transliterated). It is not linked to your account, your user ID or your device. To prevent abuse, only a daily counter of new generations is kept per account; it contains no names.</p>
-  <p>On request to hello@darttrainer.app we delete the clip for a name.</p>
+  <p>The ElevenLabs API is used for voice announcements. The text to be announced is transmitted temporarily and not stored.</p>
 
   <h2>7. Your Rights</h2>
   <p>You have the right to access, correct and delete your data. To delete your account, contact: hello@darttrainer.app</p>
